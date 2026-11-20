@@ -5,6 +5,7 @@
 
 
 ```
+npx skills@latest add pbakaus/impeccable
 
 npx skills@latest add mattpocock/skills
 
